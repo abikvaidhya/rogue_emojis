@@ -1,2 +1,3 @@
-# rogue_emogis
-app for the boys
+# rogue_emojis
+
+A new Flutter project.
